@@ -1,10 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Mystery of 24 Days</title>
+
 <style>
 body {
   margin: 0;
@@ -16,6 +16,7 @@ body {
 }
 h1 { color: #b99aff; }
 .intro { color: #c5bdcf; margin-bottom: 30px; }
+
 .calendar {
   max-width: 700px;
   margin: auto;
@@ -43,6 +44,7 @@ h1 { color: #b99aff; }
   margin-bottom: 8px;
 }
 .locked { opacity: .55; }
+
 .task {
   display: none;
   max-width: 550px;
@@ -56,6 +58,7 @@ h1 { color: #b99aff; }
 }
 .task h2 { color: #cbb6ff; }
 .task.show { display: block; }
+
 .close {
   background: #7655a8;
   color: white;
@@ -79,11 +82,15 @@ h1 { color: #b99aff; }
 </p>
 
 <div class="calendar">
-  <button class="day unlocked" onclick="openTask()">
+
+  <button class="day unlocked" onclick="openTask(1)">
     <span class="number">01</span>🔎 Open
   </button>
 
-  <div class="day locked"><span class="number">02</span>🔒</div>
+  <button class="day unlocked" onclick="openTask(2)">
+    <span class="number">02</span>🎁 Open
+  </button>
+
   <div class="day locked"><span class="number">03</span>🔒</div>
   <div class="day locked"><span class="number">04</span>🔒</div>
   <div class="day locked"><span class="number">05</span>🔒</div>
@@ -106,9 +113,11 @@ h1 { color: #b99aff; }
   <div class="day locked"><span class="number">22</span>🔒</div>
   <div class="day locked"><span class="number">23</span>🔒</div>
   <div class="day locked"><span class="number">24</span>🔒</div>
+
 </div>
 
-<div class="task" id="task">
+<!-- DAY 1 -->
+<div class="task" id="task1">
   <h2>Day 1: The Mystery Begins 🔎</h2>
 
   <p><strong>Your mission:</strong></p>
@@ -119,25 +128,82 @@ h1 { color: #b99aff; }
   <p>🇩🇪 German: Germany</p>
 
   <p>
-    Put the clues together,to receive your first christmas gift of 2026 from your girlfriend.
+    Put the clues together,to receive your first christmas gift
+    of 2026 from your girlfriend.
     Can you figure out who the mystery person is?
   </p>
 
-  <p>🎁 You will receive the gift from this mystery person at the Midweek when you find him and take a picture together </p>
+  <p>
+    🎁 You will receive the gift from this mystery person
+    at the Midweek when you find him and take a picture together
+  </p>
 
+  <button class="close" onclick="closeTasks()">Close</button>
+</div>
 
-  <button class="close" onclick="closeTask()">Close</button>
+<!-- DAY 2 -->
+<div class="task" id="task2">
+  <h2>Day 2: A Date with God ✨</h2>
+
+  <p><strong>Your mission:</strong></p>
+
+  <p>
+    Imagine that one day, you finally get to meet God
+    face-to-face. No more imagining what He is like —
+    you get to spend time with Him in person!
+  </p>
+
+  <p>
+    Here's your question, Detective:
+  </p>
+
+  <p>
+    ❤️ What is ONE fun thing you would absolutely LOVE
+    to do with God when you meet Him?
+  </p>
+
+  <p>
+    Would you go on an adventure together? Play a game?
+    Have a cooking competition? Ask Him a million questions?
+    Or maybe just laugh and have the best day ever?
+  </p>
+
+  <p>
+    There are no wrong answers. Be creative, be funny,
+    and don't hold back!
+  </p>
+
+  <p><strong>Your challenge:</strong></p>
+
+  <p>
+    Tell me what you would love to do together and WHY
+    you chose that activity. I want to hear all the details!
+  </p>
+
+  <p>
+    💜 Remember: It's not a serious theology question.
+    Just imagine the most amazing day with God!
+  </p>
+
+  <p>🎁 Your mission is complete when you share your answer with me.</p>
+
+  <button class="close" onclick="closeTasks()">Close</button>
 </div>
 
 <script>
-function openTask() {
-  document.getElementById("task").classList.add("show");
-  document.getElementById("task").scrollIntoView({
+function openTask(day) {
+  closeTasks();
+
+  document.getElementById("task" + day).classList.add("show");
+
+  document.getElementById("task" + day).scrollIntoView({
     behavior: "smooth"
   });
 }
-function closeTask() {
-  document.getElementById("task").classList.remove("show");
+
+function closeTasks() {
+  document.getElementById("task1").classList.remove("show");
+  document.getElementById("task2").classList.remove("show");
 }
 </script>
 
