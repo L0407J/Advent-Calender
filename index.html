@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -91,7 +92,10 @@ h1 { color: #b99aff; }
     <span class="number">02</span>🎁 Open
   </button>
 
-  <div class="day locked"><span class="number">03</span>🔒</div>
+  <button class="day unlocked" onclick="openTask(3)">
+    <span class="number">03</span>🎉 Open
+  </button>
+
   <div class="day locked"><span class="number">04</span>🔒</div>
   <div class="day locked"><span class="number">05</span>🔒</div>
   <div class="day locked"><span class="number">06</span>🔒</div>
@@ -128,14 +132,14 @@ h1 { color: #b99aff; }
   <p>🇩🇪 German: Germany</p>
 
   <p>
-    Put the clues together,to receive your first christmas gift
+    Put the clues together to receive your first Christmas gift
     of 2026 from your girlfriend.
     Can you figure out who the mystery person is?
   </p>
 
   <p>
     🎁 You will receive the gift from this mystery person
-    at the Midweek when you find him and take a picture together
+    at the Midweek when you find him and take a picture together.
   </p>
 
   <button class="close" onclick="closeTasks()">Close</button>
@@ -153,9 +157,7 @@ h1 { color: #b99aff; }
     you get to spend time with Him in person!
   </p>
 
-  <p>
-    Here's your question, Detective:
-  </p>
+  <p>Here's your question, Detective:</p>
 
   <p>
     ❤️ What is ONE fun thing you would absolutely LOVE
@@ -190,6 +192,66 @@ h1 { color: #b99aff; }
   <button class="close" onclick="closeTasks()">Close</button>
 </div>
 
+<!-- DAY 3 -->
+<div class="task" id="task3">
+  <h2>Day 3: Fun Time! 🎉</h2>
+
+  <p><strong>Your mission, Keonteeee:</strong></p>
+
+  <p>
+    Today is all about having fun, being creative
+    and sharing a special moment with God! 💜
+  </p>
+
+  <p>
+    📱 Your challenge is to post something on Instagram
+    (either as a text post or a video) sharing a CRAZY,
+    funny, unexpected or unforgettable moment you've
+    experienced with God.
+  </p>
+
+  <p><strong>Here are some ideas to get you started:</strong></p>
+
+  <p>
+    😂 A moment when God surprised you in the most unexpected way.
+  </p>
+
+  <p>
+    🙌 A testimony of something amazing God did in your life.
+  </p>
+
+  <p>
+    🤣 A funny or unexpected situation where you could
+    clearly see God's sense of humour.
+  </p>
+
+  <p>
+    ❤️ A moment when God showed up for you in a way
+    you never expected.
+  </p>
+
+  <p><strong>Your detective instructions:</strong></p>
+
+  <p>
+    1. Choose one crazy or memorable moment with God.
+  </p>
+
+  <p>
+    2. Share it on Instagram in text or video format.
+  </p>
+
+  <p>
+    3. Be yourself! Make it funny, honest, creative
+    or inspiring. No pressure to make it perfect.
+  </p>
+
+  <p>
+    🎁You wil be receving the suprise tomorrow at Devo
+  </p>
+
+  <button class="close" onclick="closeTasks()">Close</button>
+</div>
+
 <script>
 function openTask(day) {
   closeTasks();
@@ -204,6 +266,7 @@ function openTask(day) {
 function closeTasks() {
   document.getElementById("task1").classList.remove("show");
   document.getElementById("task2").classList.remove("show");
+  document.getElementById("task3").classList.remove("show");
 }
 </script>
 
