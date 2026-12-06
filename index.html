@@ -100,8 +100,14 @@ h1 { color: #b99aff; }
     <span class="number">04</span>🎵 Open
   </button>
 
-  <div class="day locked"><span class="number">05</span>🔒</div>
-  <div class="day locked"><span class="number">06</span>🔒</div>
+  <button class="day unlocked" onclick="openTask(5)">
+    <span class="number">05</span>📸 Open
+  </button>
+
+  <button class="day unlocked" onclick="openTask(6)">
+    <span class="number">06</span>🤗 Open
+  </button>
+
   <div class="day locked"><span class="number">07</span>🔒</div>
   <div class="day locked"><span class="number">08</span>🔒</div>
   <div class="day locked"><span class="number">09</span>🔒</div>
@@ -215,23 +221,10 @@ h1 { color: #b99aff; }
 
   <p><strong>Here are some ideas to get you started:</strong></p>
 
-  <p>
-    😂 A moment when God surprised you in the most unexpected way.
-  </p>
-
-  <p>
-    🙌 A testimony of something amazing God did in your life.
-  </p>
-
-  <p>
-    🤣 A funny or unexpected situation where you could
-    clearly see God's sense of humour.
-  </p>
-
-  <p>
-    ❤️ A moment when God showed up for you in a way
-    you never expected.
-  </p>
+  <p>😂 A moment when God surprised you in the most unexpected way.</p>
+  <p>🙌 A testimony of something amazing God did in your life.</p>
+  <p>🤣 A funny or unexpected situation where you could clearly see God's sense of humour.</p>
+  <p>❤️ A moment when God showed up for you in a way you never expected.</p>
 
   <p><strong>Your detective instructions:</strong></p>
 
@@ -269,43 +262,73 @@ h1 { color: #b99aff; }
 
   <p>
     Choose ANY song you like and give it a Christian
-    version. In other words, take the song and creatively
-    change its message or lyrics so that it becomes
-    something you can sing to God!
+    version. Take the song and creatively change its
+    message or lyrics so that it becomes something
+    you can sing to God!
   </p>
 
   <p><strong>Here's what you need to do:</strong></p>
 
+  <p>1. Pick a song you enjoy listening to.</p>
+  <p>2. Give it a Christian makeover. Get creative and make the words about God, your faith, His goodness, or your relationship with Him.</p>
+  <p>3. Find a quiet moment during your personal time with God.</p>
+  <p>4. Sing your newly transformed song to God! Don't worry about your singing voice — this is between you and Him. 😂💜</p>
+
+  <p>📱 I'll send you an example on WhatsApp to give you an idea of what I mean!</p>
+
+  <p><strong>🎁 Your detective evidence:</strong></p>
+  <p>Tell me which original song you chose and share your new Christian version with me.</p>
+
   <p>
-    1. Pick a song you enjoy listening to.
+    💜 Remember: Worship doesn't have to be complicated.
+    Sometimes it's just you, a song, and a heart that wants to praise God.
+  </p>
+
+  <p>🎁 Complete your musical mission and share your creation to claim your Day 4 reward!</p>
+
+  <button class="close" onclick="closeTasks()">Close</button>
+</div>
+
+<!-- DAY 5 -->
+<div class="task" id="task5">
+  <h2>Day 5: Fun Time! 📸</h2>
+
+  <p><strong>Your mission, Keonte:</strong></p>
+
+  <p>
+    Share something that has encouraged you, inspired you or made you think
+    differently by a picture on social media Instagram/WhatsApp describing why?. 💜
+  </p>
+
+  <p><strong>📸 The Challenge: A Picture Worth Sharing!</strong></p>
+
+  <button class="close" onclick="closeTasks()">Close</button>
+</div>
+
+<!-- DAY 6 -->
+<div class="task" id="task6">
+  <h2>Day 6: The Silent Hug Challenge! 🤗</h2>
+
+  <p><strong>Your mission, Keonte:</strong></p>
+
+  <p>
+    Today's mission is all about showing brotherly love 💜
+  </p>
+
+  <p><strong>🤗 The Challenge: A 3-Minute Hug!</strong></p>
+
+  <p>
+    Find one brother and give him a warm hug
+    that lasts for 3 FULL minutes.
   </p>
 
   <p>
-    2. Give it a Christian makeover. Get creative
-    and make the words about God, your faith,
-    His goodness, or your relationship with Him.
+    Here's the twist: You must do it WITHOUT saying
+    a single word throughout the entire hug! 😂
   </p>
 
-  <p>
-    3. Find a quiet moment during your personal
-    time with God.
-  </p>
-
-  <p>
-    4. Sing your newly transformed song to God!
-    Don't worry about your singing voice —
-    this is between you and Him. 😂💜
-  </p>
-
-  <p>
-    📱 I'll send you an example on WhatsApp
-    to give you an idea of what I mean!
-  </p>
-
-  <p>
-    You can tell me which original song you chose and share
-    your new Christian version with me.
-  </p>
+  <p>📹 A recording of you completing the 3-minute silent hug, OR</p>
+  <p>👀 Personally witnessed the challenge in person.</p>
 
 
   <button class="close" onclick="closeTasks()">Close</button>
@@ -323,7 +346,7 @@ function openTask(day) {
 }
 
 function closeTasks() {
-  for (let day = 1; day <= 4; day++) {
+  for (let day = 1; day <= 6; day++) {
     const task = document.getElementById("task" + day);
     if (task) task.classList.remove("show");
   }
