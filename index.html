@@ -58,6 +58,7 @@ h1 { color: #b99aff; }
   text-align: left;
 }
 .task h2 { color: #cbb6ff; }
+.task h3 { color: #b99aff; }
 .task.show { display: block; }
 
 .close {
@@ -122,9 +123,16 @@ h1 { color: #b99aff; }
     <span class="number">12</span>🎬 Open
   </button>
 
-  <div class="day locked"><span class="number">13</span>🔒</div>
-  <div class="day locked"><span class="number">14</span>🔒</div>
-  <div class="day locked"><span class="number">15</span>🔒</div>
+  <button class="day unlocked" onclick="openTask(13)">
+    <span class="number">13</span>✨ Open
+  </button>
+  <button class="day unlocked" onclick="openTask(14)">
+    <span class="number">14</span>✨ Open
+  </button>
+  <button class="day unlocked" onclick="openTask(15)">
+    <span class="number">15</span>✨ Open
+  </button>
+
   <div class="day locked"><span class="number">16</span>🔒</div>
   <div class="day locked"><span class="number">17</span>🔒</div>
   <div class="day locked"><span class="number">18</span>🔒</div>
@@ -243,7 +251,7 @@ h1 { color: #b99aff; }
   <button class="close" onclick="closeTasks()">Close</button>
 </div>
 
-<!-- DAYS 7 TO 12: SAME MISSION -->
+<!-- DAYS 7 TO 12 -->
 <div class="task" id="task7">
   <h2>Day 7: The Christian Creator Challenge 🎬</h2>
   <p><strong>Your mission, Detective:</strong></p>
@@ -322,14 +330,117 @@ h1 { color: #b99aff; }
 
 <div class="task" id="task12">
   <h2>Day 12: The Christian Creator Challenge 🎬</h2>
-  <p><strong>Your mission, Keonte:</strong></p>
-  <p>🎵 Christian Blue in Instagram Reel</p>
-  <p>1. Record "Christian Blue" in Audio with no disturbance and send it to Lauren.</p>
-  <p>2. Record a creative video of yourself.</p>
-  <p>3. Ask any brother for ideas or help recording video what kind of visiual would fit to the christian blue Record it.</p>
-  <p>4. Please send the vidoes to Lauren after editing check if its good and then you can proceed with next step </p>
+  <p><strong>Your mission, Detective:</strong></p>
+  <p>🎵 Use the audio "Christian Blue" to create a random video of yourself, edit it and post it as an Instagram Reel.</p>
+  <p>1. Find and use the audio "Christian Blue".</p>
+  <p>2. Record a fun or creative video of yourself.</p>
+  <p>3. Ask any brother for ideas or help.</p>
+  <p>4. Edit your video. Lauren can help with editing too!</p>
   <p>5. Post it as an Instagram Reel.</p>
+  <p>📸 Submit your Reel link or screenshot as proof.</p>
   <p>💜 Take your time, be creative and enjoy the process!</p>
+  <button class="close" onclick="closeTasks()">Close</button>
+</div>
+
+<!-- DAY 13 -->
+<div class="task" id="task13">
+  <h2>Day 13: The 2027 Vision Board Challenge ✨</h2>
+  <p><strong>Your mission, Keonte:</strong></p>
+  <p>It's time to dream BIG! Your mission is to create a Vision Board for 2027. Think about the year ahead, what you hope for, what you want to grow in and the things you would love to experience. 💜</p>
+
+  <p><strong>🎯 Your Vision Board must include these four categories:</strong></p>
+
+  <h3>1. 🌱 What Do You Want to Be Hopeful For?</h3>
+  <p>What are you looking forward to in 2027? What do you hope will happen in your life, work, relationships, personal development or future?</p>
+
+  <h3>2. 🙏 What Do You Want Your Faith to Grow In?</h3>
+  <p>Think about your relationship with God. What areas of your faith would you like to strengthen? Is there something you want to understand better, practise more or trust God with?</p>
+
+  <h3>3. 🎉 What's Something Fun You Want to Achieve?</h3>
+  <p>It doesn't have to be serious or productive! What's an exciting, adventurous, funny or completely random thing you would love to accomplish in 2027?</p>
+
+  <h3>4. 🌟 The Impossible Dream: Only God Can Do It!</h3>
+  <p>Now this is the interesting one! 😂</p>
+  <p>Choose something that feels IMPOSSIBLE for you to achieve by yourself. Something so big that if it actually happens, you will know that it was completely God and not you!</p>
+  <p>Write it down, put it on your board and leave room for God to surprise you. Who knows what He might do?</p>
+
+  <p><strong>🕵️ Instructions:</strong></p>
+  <p>1. Create your 2027 Vision Board digitally or physically.</p>
+  <p>2. Include all FOUR categories.</p>
+  <p>3. Use pictures, words, quotes, drawings or anything that represents your dreams.</p>
+  <p>4. Make it personal. Choose things that genuinely matter to you.</p>
+  <p>5. Save it somewhere you can look at throughout 2027.</p>
+
+  <p><strong>📸 Your detective evidence:</strong></p>
+  <p>Send me a picture or screenshot of your completed Vision Board, and tell me a little about your impossible dream!</p>
+
+  <button class="close" onclick="closeTasks()">Close</button>
+</div>
+
+<!-- DAY 14: SAME VISION BOARD MISSION -->
+<div class="task" id="task14">
+  <h2>Day 14: The 2027 Vision Board Challenge ✨</h2>
+  <p><strong>Your mission, Keonte:</strong></p>
+  <p>It's time to dream BIG! Your mission is to create a Vision Board for 2027. Think about the year ahead, what you hope for, what you want to grow in and the things you would love to experience. 💜</p>
+
+  <p><strong>🎯 Your Vision Board must include these four categories:</strong></p>
+
+  <h3>1. 🌱 What Do You Want to Be Hopeful For?</h3>
+  <p>What are you looking forward to in 2027? What do you hope will happen in your life, work, relationships, personal development or future?</p>
+
+  <h3>2. 🙏 What Do You Want Your Faith to Grow In?</h3>
+  <p>Think about your relationship with God. What areas of your faith would you like to strengthen? Is there something you want to understand better, practise more or trust God with?</p>
+
+  <h3>3. 🎉 What's Something Fun You Want to Achieve?</h3>
+  <p>It doesn't have to be serious or productive! What's an exciting, adventurous, funny or completely random thing you would love to accomplish in 2027?</p>
+
+  <h3>4. 🌟 The Impossible Dream: Only God Can Do It!</h3>
+  <p>Now this is the interesting one! 😂</p>
+  <p>Choose something that feels IMPOSSIBLE for you to achieve by yourself. Something so big that if it actually happens, you will know that it was completely God and not you!</p>
+  <p>Write it down, put it on your board and leave room for God to surprise you. Who knows what He might do?</p>
+
+  <p><strong> Instructions:</strong></p>
+  <p>1. Create your 2027 Vision Board digitally or physically.</p>
+  <p>2. Include all FOUR categories.</p>
+  <p>3. Use pictures, words, quotes, drawings or anything that represents your dreams.</p>
+  <p>4. Make it personal. Choose things that genuinely matter to you.</p>
+  <p>5. Save it somewhere you can look at throughout 2027.</p>
+
+  <p><strong>📸 Your detective evidence:</strong></p>
+  <p>Send me a picture or screenshot of your completed Vision Board, and tell me a little about your impossible dream!</p>
+
+  <button class="close" onclick="closeTasks()">Close</button>
+</div>
+
+<!-- DAY 15: SAME VISION BOARD MISSION -->
+<div class="task" id="task15">
+  <h2>Day 15: The 2027 Vision Board Challenge ✨</h2>
+  <p><strong>Your mission, Detective:</strong></p>
+  <p>It's time to dream BIG! Your mission is to create a Vision Board for 2027. Think about the year ahead, what you hope for, what you want to grow in and the things you would love to experience. 💜</p>
+
+  <p><strong>🎯 Your Vision Board must include these four categories:</strong></p>
+
+  <h3>1. 🌱 What Do You Want to Be Hopeful For?</h3>
+  <p>What are you looking forward to in 2027? What do you hope will happen in your life, work, relationships, personal development or future?</p>
+
+  <h3>2. 🙏 What Do You Want Your Faith to Grow In?</h3>
+  <p>Think about your relationship with God. What areas of your faith would you like to strengthen? Is there something you want to understand better, practise more or trust God with?</p>
+
+  <h3>3. 🎉 What's Something Fun You Want to Achieve?</h3>
+  <p>It doesn't have to be serious or productive! What's an exciting, adventurous, funny or completely random thing you would love to accomplish in 2027?</p>
+
+  <h3>4. 🌟 The Impossible Dream: Only God Can Do It!</h3>
+  <p>Now this is the interesting one! 😂</p>
+  <p>Choose something that feels IMPOSSIBLE for you to achieve by yourself. Something so big that if it actually happens, you will know that it was completely God and not you!</p>
+  <p>Write it down, put it on your board and leave room for God to surprise you. Who knows what He might do?</p>
+
+  <p><strong> Instructions:</strong></p>
+  <p>1. Create your 2027 Vision Board digitally or physically.</p>
+  <p>2. Include all FOUR categories.</p>
+  <p>3. Use pictures, words, quotes, drawings or anything that represents your dreams.</p>
+  <p>4. Make it personal. Choose things that genuinely matter to you.</p>
+  <p>5. Save it somewhere you can look at throughout 2027.</p>
+
   <button class="close" onclick="closeTasks()">Close</button>
 </div>
 
